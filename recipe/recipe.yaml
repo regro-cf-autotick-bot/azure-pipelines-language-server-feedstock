@@ -1,5 +1,5 @@
 context:
-  version: 0.8.0
+  version: "0.9.3"
 
 package:
   name: azure-pipelines-language-server
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/azure-pipelines-language-server/-/azure-pipelines-language-server-${{ version }}.tgz
-  sha256: 7e938544c7389795e8dc51c2f4b7d085f2e894e8903faaacce4a7ce2d5e412cd
+  sha256: b1ca6bc872db0db81ce92533e4bc12be9a8345d5aa4ea1ff7f068d049c1188f1
 
 build:
   number: 0
